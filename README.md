@@ -6,7 +6,7 @@
 
 *Almaty, Kazakhstan 🇰🇿*
 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/your_username)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/nemnelenb)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lidmitrii2005@mail.ru)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lidmitrii-hash)
 
@@ -89,17 +89,11 @@
 |---|---|
 | 📧 Email | [lidmitrii2005@mail.ru](mailto:lidmitrii2005@mail.ru) |
 | 📱 Phone | +7 707 345 68-88 |
-| 💬 Telegram | [@your_username](https://t.me/your_username) |
+| 💬 Telegram | [@nemnelenb](https://t.me/nemnelenb) |
 | 📍 Location | Almaty, Kazakhstan |
 
 </div>
 
 ---
 
-<div align="center">
 
-*🇬🇧 Open to internship opportunities · 🇷🇺 Открыт к предложениям о стажировке*
-
-![Profile Views](https://komarev.com/ghpvc/?username=lidmitrii-hash&color=1A56A0&style=for-the-badge)
-
-</div>
