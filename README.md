@@ -73,9 +73,8 @@
 
 <div align="center">
 
-![Dmitrii's GitHub Stats](https://github-readme-stats.vercel.app/api?username=lidmitrii-hash&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lidmitrii-hash&layout=compact&theme=tokyonight&hide_border=true)
+![Dmitrii's GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=lidmitrii-hash&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=lidmitrii-hash&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
